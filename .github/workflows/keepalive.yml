@@ -1,0 +1,30 @@
+name: keepalive
+
+# Pings the deep health check so the free Pinecone indexes stay active and problems show up early
+# Fails loudly (email to the owner) if the index is down.
+# Note: GitHub disables scheduled workflows after 60 days without repo activity: push a commit every ~2 months.
+
+on:
+  schedule:
+    - cron: "17 6 */3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Deep health check
+        env:
+          SITE: ${{ secrets.SITE_URL }}
+        run: |
+          if [ -z "$SITE" ]; then echo "::error::Set the SITE_URL Actions secret"; exit 1; fi
+          for i in 1 2 3; do
+            if curl -fsS --max-time 30 "$SITE/api/health?deep=1"; then echo; exit 0; fi
+            echo "attempt $i failed; retrying in 20s"; sleep 20
+          done
+          echo "::error::Pinecone looks down or out of free quota. Check app.pinecone.io (Usage + Indexes)."
+          exit 1

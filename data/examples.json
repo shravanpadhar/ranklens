@@ -1,0 +1,13 @@
+{
+  "source": "Placeholder queries in the style of MS MARCO. Notebook 05 replaces these with test-split queries where LTR moved a relevant passage to #1.",
+  "examples": [
+    { "q": "what is the capital of australia" },
+    { "q": "how long does it take to boil an egg" },
+    { "q": "what causes the northern lights" },
+    { "q": "symptoms of vitamin d deficiency" },
+    { "q": "average salary of a software engineer" },
+    { "q": "what is the boiling point of water in fahrenheit" },
+    { "q": "how many calories are in a banana" },
+    { "q": "what does a pharmacist do" }
+  ]
+}

@@ -1,0 +1,34 @@
+# deps / build
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# env (only .env.example is committed)
+.env*
+!.env.example
+
+# large data never goes in git (it lives in the Kaggle Dataset)
+*.parquet
+*.npy
+*.npz
+*.faiss
+/kaggle_outputs/
+
+# python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+
+# misc
+.DS_Store
+Thumbs.db
+.vercel
+playwright-report/
+test-results/
+

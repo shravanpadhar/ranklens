@@ -1,0 +1,40 @@
+name: e2e
+
+# Playwright + axe run here only (never installed on the laptop).
+# Triggers on successful Vercel deployments (Preview or Production) or manually.
+
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      base_url:
+        description: "URL to test (defaults to the SITE_URL secret)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  e2e:
+    if: github.event_name == 'workflow_dispatch' || github.event.deployment_status.state == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BASE_URL: ${{ github.event.inputs.base_url || github.event.deployment_status.environment_url || secrets.SITE_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright + axe (CI only)
+        run: |
+          npm i --no-save --no-audit --no-fund @playwright/test@1 @axe-core/playwright@4
+          npx playwright install --with-deps chromium
+      - name: Run e2e
+        run: npx playwright test -c tests/e2e/playwright.config.ts
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: playwright-report
+          retention-days: 7

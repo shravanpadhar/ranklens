@@ -1,0 +1,23 @@
+{
+  "placeholder": true,
+  "version": "none",
+  "note": "Replaced by notebook 05 (LightGBM dump_model output). Until then hybrid_ltr degrades to hybrid.",
+  "feature_names": [
+    "dense_score",
+    "bm25_score",
+    "dense_rank",
+    "bm25_rank",
+    "rrf_score",
+    "in_both",
+    "dense_gap",
+    "bm25_norm",
+    "q_len",
+    "d_len",
+    "term_overlap",
+    "bigram_overlap",
+    "exact_phrase",
+    "num_match",
+    "first_pos"
+  ],
+  "tree_info": []
+}

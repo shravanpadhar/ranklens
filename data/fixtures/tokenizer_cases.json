@@ -1,0 +1,1042 @@
+{
+ "generated_by": "python/ranklens/tokenizer.py",
+ "avgdl": 30.0,
+ "cases": [
+  {
+   "text": "what is the capital of australia",
+   "normalized": "what is the capital of australia",
+   "tokens": [
+    "capital",
+    "australia"
+   ],
+   "indices": [
+    3776985003,
+    354230217
+   ],
+   "query_vector": {
+    "indices": [
+     354230217,
+     3776985003
+    ],
+    "values": [
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     354230217,
+     3776985003
+    ],
+    "values": [
+     1.6176470588235297,
+     1.6176470588235297
+    ]
+   }
+  },
+  {
+   "text": "What Is The Capital Of Australia?",
+   "normalized": "what is the capital of australia",
+   "tokens": [
+    "capital",
+    "australia"
+   ],
+   "indices": [
+    3776985003,
+    354230217
+   ],
+   "query_vector": {
+    "indices": [
+     354230217,
+     3776985003
+    ],
+    "values": [
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     354230217,
+     3776985003
+    ],
+    "values": [
+     1.6176470588235297,
+     1.6176470588235297
+    ]
+   }
+  },
+  {
+   "text": "",
+   "normalized": "",
+   "tokens": [],
+   "indices": [],
+   "query_vector": {
+    "indices": [],
+    "values": []
+   },
+   "doc_vector": {
+    "indices": [],
+    "values": []
+   }
+  },
+  {
+   "text": "   ",
+   "normalized": "",
+   "tokens": [],
+   "indices": [],
+   "query_vector": {
+    "indices": [],
+    "values": []
+   },
+   "doc_vector": {
+    "indices": [],
+    "values": []
+   }
+  },
+  {
+   "text": "the of and a an",
+   "normalized": "the of and a an",
+   "tokens": [],
+   "indices": [],
+   "query_vector": {
+    "indices": [],
+    "values": []
+   },
+   "doc_vector": {
+    "indices": [],
+    "values": []
+   }
+  },
+  {
+   "text": "Hello, world! How's it going?",
+   "normalized": "hello world how s it going",
+   "tokens": [
+    "hello",
+    "world",
+    "going"
+   ],
+   "indices": [
+    1335831723,
+    933488787,
+    189712013
+   ],
+   "query_vector": {
+    "indices": [
+     189712013,
+     933488787,
+     1335831723
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     189712013,
+     933488787,
+     1335831723
+    ],
+    "values": [
+     1.5827338129496402,
+     1.5827338129496402,
+     1.5827338129496402
+    ]
+   }
+  },
+  {
+   "text": "U.S.A. vs. U.K.",
+   "normalized": "u s a vs u k",
+   "tokens": [
+    "vs"
+   ],
+   "indices": [
+    1447683278
+   ],
+   "query_vector": {
+    "indices": [
+     1447683278
+    ],
+    "values": [
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     1447683278
+    ],
+    "values": [
+     1.6541353383458648
+    ]
+   }
+  },
+  {
+   "text": "COVID-19 symptoms in 2020",
+   "normalized": "covid 19 symptoms in 2020",
+   "tokens": [
+    "covid",
+    "19",
+    "symptoms",
+    "2020"
+   ],
+   "indices": [
+    3772239278,
+    350953279,
+    2375983617,
+    1177110277
+   ],
+   "query_vector": {
+    "indices": [
+     350953279,
+     1177110277,
+     2375983617,
+     3772239278
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     350953279,
+     1177110277,
+     2375983617,
+     3772239278
+    ],
+    "values": [
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875
+    ]
+   }
+  },
+  {
+   "text": "iPhone 15 Pro Max price",
+   "normalized": "iphone 15 pro max price",
+   "tokens": [
+    "iphone",
+    "15",
+    "pro",
+    "max",
+    "price"
+   ],
+   "indices": [
+    1701601664,
+    418063755,
+    1350222168,
+    3617776409,
+    189023530
+   ],
+   "query_vector": {
+    "indices": [
+     189023530,
+     418063755,
+     1350222168,
+     1701601664,
+     3617776409
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     189023530,
+     418063755,
+     1350222168,
+     1701601664,
+     3617776409
+    ],
+    "values": [
+     1.517241379310345,
+     1.517241379310345,
+     1.517241379310345,
+     1.517241379310345,
+     1.517241379310345
+    ]
+   }
+  },
+  {
+   "text": "café naïve résumé",
+   "normalized": "caf na ve r sum",
+   "tokens": [
+    "caf",
+    "na",
+    "sum"
+   ],
+   "indices": [
+    4168369661,
+    1412848112,
+    3712891560
+   ],
+   "query_vector": {
+    "indices": [
+     1412848112,
+     3712891560,
+     4168369661
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     1412848112,
+     3712891560,
+     4168369661
+    ],
+    "values": [
+     1.5827338129496402,
+     1.5827338129496402,
+     1.5827338129496402
+    ]
+   }
+  },
+  {
+   "text": "Ｆｕｌｌｗｉｄｔｈ ＡＳＣＩＩ １２３",
+   "normalized": "fullwidth ascii 123",
+   "tokens": [
+    "fullwidth",
+    "ascii",
+    "123"
+   ],
+   "indices": [
+    678388872,
+    301489840,
+    1916298011
+   ],
+   "query_vector": {
+    "indices": [
+     301489840,
+     678388872,
+     1916298011
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     301489840,
+     678388872,
+     1916298011
+    ],
+    "values": [
+     1.5827338129496402,
+     1.5827338129496402,
+     1.5827338129496402
+    ]
+   }
+  },
+  {
+   "text": "“smart quotes” and ‘single’ ones",
+   "normalized": "smart quotes and single ones",
+   "tokens": [
+    "smart",
+    "quotes",
+    "single",
+    "ones"
+   ],
+   "indices": [
+    2929190866,
+    2967118636,
+    2133018345,
+    2811056276
+   ],
+   "query_vector": {
+    "indices": [
+     2133018345,
+     2811056276,
+     2929190866,
+     2967118636
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     2133018345,
+     2811056276,
+     2929190866,
+     2967118636
+    ],
+    "values": [
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875
+    ]
+   }
+  },
+  {
+   "text": "don't won't can't shouldn't",
+   "normalized": "don t won t can t shouldn t",
+   "tokens": [],
+   "indices": [],
+   "query_vector": {
+    "indices": [],
+    "values": []
+   },
+   "doc_vector": {
+    "indices": [],
+    "values": []
+   }
+  },
+  {
+   "text": "a b c 1 2 3",
+   "normalized": "a b c 1 2 3",
+   "tokens": [
+    "1",
+    "2",
+    "3"
+   ],
+   "indices": [
+    873244444,
+    923577301,
+    906799682
+   ],
+   "query_vector": {
+    "indices": [
+     873244444,
+     906799682,
+     923577301
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     873244444,
+     906799682,
+     923577301
+    ],
+    "values": [
+     1.5827338129496402,
+     1.5827338129496402,
+     1.5827338129496402
+    ]
+   }
+  },
+  {
+   "text": "repeat repeat repeat token token",
+   "normalized": "repeat repeat repeat token token",
+   "tokens": [
+    "repeat",
+    "repeat",
+    "repeat",
+    "token",
+    "token"
+   ],
+   "indices": [
+    3650857002,
+    3650857002,
+    3650857002,
+    2491017778,
+    2491017778
+   ],
+   "query_vector": {
+    "indices": [
+     2491017778,
+     3650857002
+    ],
+    "values": [
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     2491017778,
+     3650857002
+    ],
+    "values": [
+     1.7959183673469388,
+     1.9130434782608696
+    ]
+   }
+  },
+  {
+   "text": "e-mail e‑mail (non-breaking hyphen)",
+   "normalized": "e mail e mail non breaking hyphen",
+   "tokens": [
+    "mail",
+    "mail",
+    "non",
+    "breaking",
+    "hyphen"
+   ],
+   "indices": [
+    3968918830,
+    3968918830,
+    800171516,
+    4005556368,
+    2385508033
+   ],
+   "query_vector": {
+    "indices": [
+     800171516,
+     2385508033,
+     3968918830,
+     4005556368
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     800171516,
+     2385508033,
+     3968918830,
+     4005556368
+    ],
+    "values": [
+     1.517241379310345,
+     1.517241379310345,
+     1.7959183673469388,
+     1.517241379310345
+    ]
+   }
+  },
+  {
+   "text": "x² + y² = z²",
+   "normalized": "x2 y2 z2",
+   "tokens": [
+    "x2",
+    "y2",
+    "z2"
+   ],
+   "indices": [
+    258149615,
+    2371879346,
+    526885709
+   ],
+   "query_vector": {
+    "indices": [
+     258149615,
+     526885709,
+     2371879346
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     258149615,
+     526885709,
+     2371879346
+    ],
+    "values": [
+     1.5827338129496402,
+     1.5827338129496402,
+     1.5827338129496402
+    ]
+   }
+  },
+  {
+   "text": "ﬁnance ﬂow (ligatures)",
+   "normalized": "finance flow ligatures",
+   "tokens": [
+    "finance",
+    "flow",
+    "ligatures"
+   ],
+   "indices": [
+    2503230957,
+    3184006805,
+    621667693
+   ],
+   "query_vector": {
+    "indices": [
+     621667693,
+     2503230957,
+     3184006805
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     621667693,
+     2503230957,
+     3184006805
+    ],
+    "values": [
+     1.5827338129496402,
+     1.5827338129496402,
+     1.5827338129496402
+    ]
+   }
+  },
+  {
+   "text": "temperature 98.6°F",
+   "normalized": "temperature 98 6 f",
+   "tokens": [
+    "temperature",
+    "98",
+    "6"
+   ],
+   "indices": [
+    3924994357,
+    335455588,
+    856466825
+   ],
+   "query_vector": {
+    "indices": [
+     335455588,
+     856466825,
+     3924994357
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     335455588,
+     856466825,
+     3924994357
+    ],
+    "values": [
+     1.5827338129496402,
+     1.5827338129496402,
+     1.5827338129496402
+    ]
+   }
+  },
+  {
+   "text": "C++ and C# programming",
+   "normalized": "c and c programming",
+   "tokens": [
+    "programming"
+   ],
+   "indices": [
+    3104893966
+   ],
+   "query_vector": {
+    "indices": [
+     3104893966
+    ],
+    "values": [
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     3104893966
+    ],
+    "values": [
+     1.6541353383458648
+    ]
+   }
+  },
+  {
+   "text": "$100,000 salary",
+   "normalized": "100 000 salary",
+   "tokens": [
+    "100",
+    "000",
+    "salary"
+   ],
+   "indices": [
+    1731450012,
+    3855301319,
+    1581085507
+   ],
+   "query_vector": {
+    "indices": [
+     1581085507,
+     1731450012,
+     3855301319
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     1581085507,
+     1731450012,
+     3855301319
+    ],
+    "values": [
+     1.5827338129496402,
+     1.5827338129496402,
+     1.5827338129496402
+    ]
+   }
+  },
+  {
+   "text": "tab\tseparated\nnew line",
+   "normalized": "tab separated new line",
+   "tokens": [
+    "tab",
+    "separated",
+    "new",
+    "line"
+   ],
+   "indices": [
+    2566336076,
+    2224563252,
+    681154065,
+    400234023
+   ],
+   "query_vector": {
+    "indices": [
+     400234023,
+     681154065,
+     2224563252,
+     2566336076
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     400234023,
+     681154065,
+     2224563252,
+     2566336076
+    ],
+    "values": [
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875
+    ]
+   }
+  },
+  {
+   "text": "emoji 🚀 rocket launch",
+   "normalized": "emoji rocket launch",
+   "tokens": [
+    "emoji",
+    "rocket",
+    "launch"
+   ],
+   "indices": [
+    1251012413,
+    3866886229,
+    4055382118
+   ],
+   "query_vector": {
+    "indices": [
+     1251012413,
+     3866886229,
+     4055382118
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     1251012413,
+     3866886229,
+     4055382118
+    ],
+    "values": [
+     1.5827338129496402,
+     1.5827338129496402,
+     1.5827338129496402
+    ]
+   }
+  },
+  {
+   "text": "Ⅻ roman numeral twelve",
+   "normalized": "xii roman numeral twelve",
+   "tokens": [
+    "xii",
+    "roman",
+    "numeral",
+    "twelve"
+   ],
+   "indices": [
+    3078276345,
+    4037522610,
+    1206184125,
+    4113902516
+   ],
+   "query_vector": {
+    "indices": [
+     1206184125,
+     3078276345,
+     4037522610,
+     4113902516
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     1206184125,
+     3078276345,
+     4037522610,
+     4113902516
+    ],
+    "values": [
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875
+    ]
+   }
+  },
+  {
+   "text": "İstanbul ISTANBUL istanbul",
+   "normalized": "i stanbul istanbul istanbul",
+   "tokens": [
+    "stanbul",
+    "istanbul",
+    "istanbul"
+   ],
+   "indices": [
+    1573715236,
+    1059843399,
+    1059843399
+   ],
+   "query_vector": {
+    "indices": [
+     1059843399,
+     1573715236
+    ],
+    "values": [
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     1059843399,
+     1573715236
+    ],
+    "values": [
+     1.8410041841004186,
+     1.5827338129496402
+    ]
+   }
+  },
+  {
+   "text": "straße STRASSE",
+   "normalized": "stra e strasse",
+   "tokens": [
+    "stra",
+    "strasse"
+   ],
+   "indices": [
+    3462102627,
+    92381716
+   ],
+   "query_vector": {
+    "indices": [
+     92381716,
+     3462102627
+    ],
+    "values": [
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     92381716,
+     3462102627
+    ],
+    "values": [
+     1.6176470588235297,
+     1.6176470588235297
+    ]
+   }
+  },
+  {
+   "text": "how long does it take to boil an egg",
+   "normalized": "how long does it take to boil an egg",
+   "tokens": [
+    "long",
+    "take",
+    "boil",
+    "egg"
+   ],
+   "indices": [
+    3270303571,
+    171151446,
+    3835836635,
+    1501368774
+   ],
+   "query_vector": {
+    "indices": [
+     171151446,
+     1501368774,
+     3270303571,
+     3835836635
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     171151446,
+     1501368774,
+     3270303571,
+     3835836635
+    ],
+    "values": [
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875
+    ]
+   }
+  },
+  {
+   "text": "define photosynthesis",
+   "normalized": "define photosynthesis",
+   "tokens": [
+    "define",
+    "photosynthesis"
+   ],
+   "indices": [
+    1788839250,
+    2944274927
+   ],
+   "query_vector": {
+    "indices": [
+     1788839250,
+     2944274927
+    ],
+    "values": [
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     1788839250,
+     2944274927
+    ],
+    "values": [
+     1.6176470588235297,
+     1.6176470588235297
+    ]
+   }
+  },
+  {
+   "text": "1st 2nd 3rd 4th",
+   "normalized": "1st 2nd 3rd 4th",
+   "tokens": [
+    "1st",
+    "2nd",
+    "3rd",
+    "4th"
+   ],
+   "indices": [
+    903456107,
+    1535048927,
+    212683548,
+    4187730023
+   ],
+   "query_vector": {
+    "indices": [
+     212683548,
+     903456107,
+     1535048927,
+     4187730023
+    ],
+    "values": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     212683548,
+     903456107,
+     1535048927,
+     4187730023
+    ],
+    "values": [
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875,
+     1.5492957746478875
+    ]
+   }
+  },
+  {
+   "text": "ALL STOPWORDS: is it the of",
+   "normalized": "all stopwords is it the of",
+   "tokens": [
+    "stopwords"
+   ],
+   "indices": [
+    2786924074
+   ],
+   "query_vector": {
+    "indices": [
+     2786924074
+    ],
+    "values": [
+     1.0
+    ]
+   },
+   "doc_vector": {
+    "indices": [
+     2786924074
+    ],
+    "values": [
+     1.6541353383458648
+    ]
+   }
+  }
+ ]
+}

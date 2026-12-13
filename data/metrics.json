@@ -1,0 +1,23 @@
+{
+  "status": "pending",
+  "note": "Placeholder. Notebook 05 writes the real file (and notebook 06 adds the live section). No numbers are shown until then.",
+  "generated_at": null,
+  "model_version": null,
+  "dataset": {
+    "source": "microsoft/ms_marco v1.1 (Hugging Face)",
+    "corpus_size": 120000,
+    "queries": { "train": 8000, "valid": 2000, "test": 1000 },
+    "avg_passage_tokens": null,
+    "avg_passage_chars": null,
+    "rel_per_query": null
+  },
+  "methods": [],
+  "candidates": {},
+  "ann": null,
+  "ann_production": null,
+  "ablations": [],
+  "feature_importance": [],
+  "ranker": null,
+  "latency": { "offline": [] },
+  "live": null
+}

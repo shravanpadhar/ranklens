@@ -1,0 +1,44 @@
+{
+  "name": "ranklens",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RankLens: an explainable two-stage search and ranking engine",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "vitest",
+    "check:artifacts": "node scripts/check-artifacts.mjs",
+    "setup:pinecone": "node scripts/setup-pinecone.mjs",
+    "verify:groq": "node scripts/verify-groq.mjs"
+  },
+  "dependencies": {
+    "@upstash/ratelimit": "^2.0.4",
+    "@upstash/redis": "^1.35.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitest/coverage-v8": "^3.2.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.5.1",
+    "msw": "^2.10.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5",
+    "vitest": "^3.2.0"
+  }
+}
