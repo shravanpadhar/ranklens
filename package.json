@@ -17,7 +17,8 @@
     "test": "vitest",
     "check:artifacts": "node scripts/check-artifacts.mjs",
     "setup:pinecone": "node scripts/setup-pinecone.mjs",
-    "verify:groq": "node scripts/verify-groq.mjs"
+    "verify:groq": "node scripts/verify-groq.mjs",
+    "import:kaggle": "node scripts/import-kaggle.mjs"
   },
   "dependencies": {
     "@upstash/ratelimit": "^2.0.4",

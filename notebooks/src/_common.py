@@ -2,7 +2,6 @@
 # Shared first cell for every RankLens notebook (inlined by python/build_notebooks.py).
 
 # %%
-# ⚠️ Change this to your GitHub repo before running.
 REPO_URL = "https://github.com/shravanpadhar/ranklens"
 
 import glob
@@ -13,7 +12,8 @@ import sys
 import time
 from pathlib import Path
 
-REPO = Path("/kaggle/working/ranklens")
+# Cloned OUTSIDE /kaggle/working so it is not saved as notebook output (its data/ holds placeholders).
+REPO = Path("/tmp/ranklens")
 if not REPO.exists():
     subprocess.run(["git", "clone", "--depth", "1", REPO_URL, str(REPO)], check=True)
 sys.path.insert(0, str(REPO / "python"))
@@ -28,6 +28,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 def find_input(name: str) -> Path:
     """Finds a file among attached inputs (datasets or other notebooks' outputs) or this notebook's output."""
     hits = glob.glob(f"/kaggle/input/**/{name}", recursive=True) + glob.glob(str(OUT / name))
+    hits = [h for h in hits if "/ranklens/data/" not in h and "/ranklens/python/" not in h]  # never a repo copy
     if not hits:
         raise FileNotFoundError(f"{name} not found. Attach the notebook that produces it via 'Add Input'.")
     return Path(sorted(hits)[0])
